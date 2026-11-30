@@ -149,7 +149,7 @@ meaningful.
 |---|---|---|
 | `fields.npz` | 4 900 429 B | `1dfcc875b8026f1ca5734b50dfaa8384` |
 | `grid.npz` | 7 607 B | `c03bbcac94cf3ea13a37e33c5fe10c8e` |
-| `meta.json` | 527 B | `588390438d62d230a1589cec33f8698d` |
+| `meta.json` | 495 B | `c5894a14e89f31e1173741839e3949d3` |
 
 Regenerate it with
 
