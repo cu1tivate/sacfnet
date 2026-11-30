@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "SACF-Net: sparse cylinder-wake forecasting with a spatially structured recurrent state"
+message: "If you use this software, please cite the associated paper."
+type: software
+authors:
+  - name: "SACF-Net authors"
+version: "1.0.0"
+date-released: "2026-11-30"
+license: MIT
+repository-code: "https://github.com/cu1tivate/sacfnet"
+keywords:
+  - sparse observations
+  - flow forecasting
+  - cylinder wake
+  - convolutional LSTM
+  - physics-informed machine learning

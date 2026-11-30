@@ -1,0 +1,33 @@
+{
+  "kind": "synthetic sample",
+  "purpose": "pipeline smoke test only, not a physical solution",
+  "n_frames": 40,
+  "grid_shape": [
+    100,
+    200
+  ],
+  "fields_shape": [
+    40,
+    100,
+    200,
+    4
+  ],
+  "fields_dtype": "float16",
+  "channels": {
+    "0": "U_x (m/s)",
+    "1": "V_y (m/s)",
+    "2": "P (Pa)",
+    "3": "vorticity_z (1/s)"
+  },
+  "geometry": {
+    "D_m": 0.01,
+    "R_m": 0.005,
+    "window_m": [
+      0.085,
+      0.2,
+      0.08,
+      0.12
+    ]
+  },
+  "seed": 0
+}
