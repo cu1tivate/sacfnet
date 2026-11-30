@@ -250,14 +250,13 @@ expected output of every table and figure of the paper, in order.
 
 ## 11. Before you publish
 
-Three fields still carry placeholders and must be filled in before the repository
-is made public.
+Two fields in `CITATION.cff` still carry placeholders and must be filled in
+before the repository is made public.
 
-| File | Field | Placeholder |
+| File | Field | Current value |
 |---|---|---|
 | `CITATION.cff` | `authors[].name` | `SACF-Net authors` |
 | `CITATION.cff` | `title` | `SACF-Net: sparse cylinder-wake forecasting with a spatially structured recurrent state` |
-| `CITATION.cff` | `repository-code` | `https://github.com/<your-github-username>/sacfnet` |
 
 The repository is otherwise complete: `LICENSE`, `CITATION.cff`, `README.md` and
 `.gitignore` are in place, the largest single file is 4.9 MB, and no trained
